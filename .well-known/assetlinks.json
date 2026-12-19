@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.yomik37.prvky",
+      "sha256_cert_fingerprints": [
+        "14:C3:2E:53:E0:5B:DE:E3:EE:7B:B9:6A:F9:9D:26:EE:64:8E:E6:CE:BC:46:07:F0:16:B7:55:EE:07:EB:B3:CB"
+      ]
+    }
+  }
+]
