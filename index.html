@@ -1,7 +1,44 @@
 <!DOCTYPE html>
-<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hry od Yomika</title>
-<style>body{font-family:system-ui,sans-serif;max-width:600px;margin:0 auto;padding:24px;line-height:1.5}a{font-weight:700}</style></head>
-<body><h1>Hry od Yomika</h1>
-<ul><li><a href="prvky/">PrVKY</a> – skládej ze značek chemických prvků sloučeniny a česká slova.</li></ul>
-</body></html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111118">
+<title>Hry a appky od Yomika</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#111118;color:#f2f2f5;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:640px;margin:0 auto;padding:40px 20px 30px}
+h1{font-size:38px;font-weight:800;letter-spacing:-1px}
+h1 span{color:#7c6cff}
+.sub{color:#9a9aae;margin-top:6px;font-size:17px}
+.list{margin-top:32px;display:flex;flex-direction:column;gap:14px}
+a.card{display:flex;gap:16px;align-items:center;text-decoration:none;color:inherit;background:#1b1b24;border:1px solid #2c2c3a;border-radius:20px;padding:18px 18px;transition:transform .15s,border-color .15s}
+a.card:hover{transform:translateY(-2px);border-color:#7c6cff}
+.ico{flex:0 0 56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800}
+.t{font-size:20px;font-weight:700}
+.d{color:#9a9aae;font-size:15px;margin-top:3px;line-height:1.4}
+footer{color:#6c6c80;font-size:13px;text-align:center;margin-top:40px}
+footer a{color:#9a9aae}
+</style>
+</head>
+<body>
+<main>
+  <h1>Yomik<span>.</span></h1>
+  <div class="sub">Hry a appky, které můžeš hned hrát v prohlížeči.</div>
+
+  <div class="list">
+    <a class="card" href="prvky/">
+      <div class="ico" style="background:#1f3a2e;color:#4ee59a">Pr</div>
+      <div><div class="t">PrVKY</div><div class="d">Skládej ze značek chemických prvků sloučeniny a česká slova.</div></div>
+    </a>
+    <a class="card" href="svihopis/">
+      <div class="ico" style="background:#2a2550;color:#a99cff">Š</div>
+      <div><div class="t">Švihopis</div><div class="d">Čeština pro 9. třídu – pravopis, větný rozbor a slovní druhy švihnutím prstu.</div></div>
+    </a>
+  </div>
+
+  <footer>Kontakt: <a href="mailto:yomikgames@gmail.com">yomikgames@gmail.com</a></footer>
+</main>
+</body>
+</html>
