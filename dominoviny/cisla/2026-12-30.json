@@ -1,0 +1,230 @@
+{
+ "den": "Středa 30. prosince 2026",
+ "cislo": "Zkušební číslo",
+ "za": "úterý 29. 12.",
+ "titulka": {
+  "n": "Spirála padá dvakrát, omluva přichází jednou",
+  "t": "Dopoledne shazuje spirálu Hulin, večer Jana a do chatu píše: „Huline, sorry.“ Spirála na svou omluvu stále čeká."
+ },
+ "cisla": [
+  [
+   13,
+   "hráčů"
+  ],
+  [
+   9704,
+   "kostek"
+  ],
+  [
+   2,
+   "pády"
+  ],
+  [
+   7,
+   "najednou online"
+  ]
+ ],
+ "pocasi": {
+  "n": "Bílo, sucho, místy suky",
+  "t": "Spirála stojí ráno na obyčejném bílém dřevě, čekáme tedy bílou středu bez sněhu. Úterní přechod ze staré půdy přes bílé dřevo na silnici jsme předpověděli naprosto přesně. Hned dnes ráno."
+ },
+ "prijde": {
+  "n": "Hvězdy čekají na losování",
+  "t": "Sezóna 11 končí na Silvestra o půlnoci a hru rozzáří ohňostroj. Pak začne první týden ve znamení, který se teprve vylosuje, takže hvězdy zatím nevědí, co na nás mají."
+ },
+ "zahada": {
+  "n": "K čemu jsou vlastně Emeraldy?",
+  "t": "Přišel už na to někdo? Redakce to neví, a tak svolala mimořádnou poradu. Nevěděl to na ní nikdo a zápis je proto přísně tajný."
+ },
+ "lov": {
+  "n": "Sova se chytila jen jedna",
+  "t": "Hulin hlásí 156 úlovků, EliVonDrache 130 a Frogetka 106. Sova je mezi všemi 633 úlovky jediná, čímž ostatní sovy obhájily pověst moudrých ptáků."
+ },
+ "lovci": [
+  [
+   "Hulin",
+   156
+  ],
+  [
+   "EliVonDrache",
+   130
+  ],
+  [
+   "Frogetka",
+   106
+  ],
+  [
+   "Zelo",
+   50
+  ],
+  [
+   "Jana",
+   40
+  ]
+ ],
+ "stavitele": [
+  [
+   "Hulin",
+   1966
+  ],
+  [
+   "EliVonDrache",
+   1619
+  ],
+  [
+   "Frogetka",
+   1519
+  ],
+  [
+   "Jana",
+   1006
+  ],
+  [
+   "Neri",
+   613
+  ]
+ ],
+ "body": [
+  [
+   "EliVonDrache",
+   6633554
+  ],
+  [
+   "Hulin",
+   5665526
+  ],
+  [
+   "Jana",
+   3487354
+  ],
+  [
+   "Frogetka",
+   3178228
+  ],
+  [
+   "Zelo",
+   1870194
+  ]
+ ],
+ "hry": {
+  "n": "Páv měl víc, a proto prohrál",
+  "t": "Frogetka skládá v pokeru barvu za 78 400 bodů a Zelo vyhrává nad pávem 103 950 bodů, když má 21 a páv 23. Páv výsledek neuznává a žádá, aby mu někdo vysvětlil, od kdy je 23 méně."
+ },
+ "karty": [
+  [
+   "A",
+   "♥"
+  ],
+  [
+   "J",
+   "♥"
+  ],
+  [
+   "9",
+   "♥"
+  ],
+  [
+   "6",
+   "♥"
+  ],
+  [
+   "3",
+   "♥"
+  ]
+ ],
+ "kartyPopis": "Karty jsou ilustrační, barva skutečná.",
+ "stolek": {
+  "n": "Šéf vyhrává čtyřikrát, začátek a konec nestíhá",
+  "t": "Yomik vítězí ve čtyřech ze sedmi partií domina, jenže tu první ve 14:24 bere Limča a tu poslední ve 20:11 Hulin. V 16:39 se raduje Petra, poraženým soupeřem je Hulin. Šachy nehrál nikdo, a zůstávají tak bez porážky."
+ },
+ "krimi": {
+  "n": "Zlodějka okradena, žádá spravedlnost",
+  "t": "Ve 13:06 skládá Limča velké ulti za 15 647 bodů. Ještě tutéž minutu z něj 14 805 bodů odnáší krysa, kterou chová Meiys. Vzápětí ji přepadá krysa, za kterou odpovídá EliVonDrache, a bere jí 14 811 bodů, tedy víc, než si poctivě nakradla. Okradená krysa chtěla podat trestní oznámení, ale zarazila se u kolonky „původ majetku“."
+ },
+ "stopa": {
+  "n": "Dort pod dohledem",
+  "t": "Meiys má ten den narozeniny a ve hře dort. Policie u něj doporučuje stálou hlídku."
+ },
+ "stity": [
+  [
+   "Jana",
+   13
+  ],
+  [
+   "Hulin",
+   7
+  ],
+  [
+   "Arinka",
+   1
+  ]
+ ],
+ "kultura": {
+  "n": "Kostky míří k filmu",
+  "t": "Soutěž Do-Miss má téma Film a seriál, kostky přijímá do pátku 1. ledna do 20:00 a vyhlašuje v neděli 3. ledna v 19:00. Náš kritik už favorita má, je s vajíčkem a okurkou."
+ },
+ "laborator": {
+  "n": "Věda má koberec, ale neunese ho",
+  "t": "Hráči skládají v Chemii 18 nových slov, Jana má koberec, Hulin knihovnu a Yomik licousy. Frogetka k tomu objevuje slovo nepoponesla, a koberec tak zůstává v laboratoři."
+ },
+ "trh": {
+  "n": "Zkumavky mizí ještě před snídaní",
+  "t": "Zkumavek po 250 Đ se prodalo 9, z toho pět mezi 7:21 a 7:34 do jedněch rukou. Baňka za 600 Đ se prodala jen jedna, ty ruce už byly plné."
+ },
+ "parte": {
+  "n": "Odešly vstoje",
+  "t": "S úctou se loučíme se spirálou o 3 447 kostkách, která nás opustila v 10:46, a se spirálou o 4 748 kostkách, která ji následovala v 19:51. Odešly náhle a v kruhu svých nejbližších. Květiny prosíme nepokládejte, pokládejte kostky."
+ },
+ "pady": [
+  [
+   "Jana",
+   4748
+  ],
+  [
+   "Hulin",
+   3447
+  ]
+ ],
+ "bulvar": [
+  {
+   "n": "Želva po hádce odešla z domu",
+   "t": "Práskla dveřmi a vyrazila do světa. Večer zjistila, že je pořád doma. Hádka pokračuje."
+  },
+  {
+   "n": "Sova si stěžuje na hlučné sousedy",
+   "t": "Vrtají prý přes den, kdy slušní lidé spí. Domovní schůzi svolala na třetí ráno. Všechny návrhy prošly jednomyslně, jejím hlasem."
+  },
+  {
+   "n": "Chřestýš končí v orchestru",
+   "t": "Hrál na chřestidlo bezchybně, ale při každém sólu se vyprázdnil sál. Kritika ocenila hlavně tempo. Publika."
+  },
+  {
+   "n": "Žába na prameni zavedla úřední hodiny",
+   "t": "Kdo chce vodu, musí nově podat žádost. Formulář se vyplňuje výhradně vodovými barvami. Voda na ně je k dostání za žábou."
+  }
+ ],
+ "anonce": [
+  [
+   "Pronajmu ulitu, světlou a bez jediného rohu. Rohy si při stěhování beru s sebou.",
+   "Šnek na odchodu"
+  ],
+  [
+   "Daruji žebřík, stačí si ho postavit zpátky ke zdi. Spěchá, jsem na střeše.",
+   "Majitel nahoře"
+  ],
+  [
+   "Hledám svědky, kteří mě v pondělí u sýra neviděli. Ať se přihlásí všichni, bylo jich hodně.",
+   "Nevinná krysa"
+  ],
+  [
+   "Hledám parťáka na schovávanou. Toho minulého hledám také.",
+   "Pořád počítám"
+  ]
+ ],
+ "reklama": {
+  "n": "Bojíte se pavouků?",
+  "t": "Oni vás taky. Seznamte se opatrně.",
+  "u": "/fobie/",
+  "l": "yomikgames.cz/fobie"
+ }
+}

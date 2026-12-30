@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f3f3">
+<title>Dominoviny</title><meta name="description" content="Ranní noviny hry Do-Mi-Oh-YEAH!. Kdo shodil spirálu, kdo okradl krysu a proč páv neuznává výsledek."><link rel="canonical" href="https://yomikgames.cz/dominoviny/">
+<meta property="og:type" content="website"><meta property="og:title" content="Dominoviny"><meta property="og:description" content="Ranní noviny hry Do-Mi-Oh-YEAH!. Kdo shodil spirálu, kdo okradl krysu a proč páv neuznává výsledek."><meta property="og:url" content="https://yomikgames.cz/dominoviny/"><meta property="og:image" content="https://yomikgames.cz/dominoviny/nahled.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f3f3f3'/%3E%3Crect x='9' y='3' width='14' height='26' rx='2' fill='%23fff' stroke='%23111' stroke-width='2'/%3E%3Cpath d='M11 16h10' stroke='%23111' stroke-width='1.500'/%3E%3Ccircle cx='16' cy='9.500' r='2'/%3E%3Ccircle cx='13' cy='20' r='1.700'/%3E%3Ccircle cx='19' cy='25' r='1.700'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Titul;src:url(pismo/titul.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Nadpis;src:url(pismo/nadpis-latin-ext.woff2) format('woff2');font-weight:900;font-style:normal;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Nadpis;src:url(pismo/nadpis-latin.woff2) format('woff2');font-weight:900;font-style:normal;font-display:swap}
+@font-face{font-family:Text;src:url(pismo/text-latin-ext-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Text;src:url(pismo/text-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Text;src:url(pismo/text-latin-ext-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Text;src:url(pismo/text-latin-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Text;src:url(pismo/text-latin-ext-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap;unicode-range:U+0100-02FF,U+1E00-1EFF}
+@font-face{font-family:Text;src:url(pismo/text-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+:root{color-scheme:light;--paper:#f3f3f3;--ink:#111;--mid:#555}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#161616;color:var(--ink);font:17px/1.5 Text,Georgia,serif}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid #777;outline-offset:2px}a{color:inherit}
+h1,h2,h3{font-family:Nadpis,Georgia,serif;font-weight:900;line-height:1.1;margin:0;text-wrap:balance}p{margin:0 0 .7em}svg{display:block;width:100%;height:auto}
+.sheet{max-width:820px;min-height:100vh;margin:auto;padding:14px clamp(16px,4vw,40px) 32px;background:var(--paper);animation:un .6s cubic-bezier(.2,.8,.3,1)}
+@keyframes un{from{clip-path:inset(0 0 94% 0);transform:translateY(30vh)}to{clip-path:inset(0);transform:none}}
+@media (prefers-reduced-motion:reduce){.sheet{animation:none}}
+.mast{font:400 clamp(54px,15vw,108px)/1 Titul,serif;text-align:center;margin:4px 0 8px}
+.date{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 14px;border-top:3px solid;border-bottom:1px solid;padding:5px 0;font-size:15px}
+nav{position:sticky;top:0;z-index:2;display:flex;overflow-x:auto;background:var(--paper);border-bottom:3px double;margin-bottom:18px;scrollbar-width:none}
+nav button{flex:1 0 auto;min-height:46px;padding:0 11px;border:0;background:none;font-weight:700;font-size:16px}nav button[aria-current=true]{background:var(--ink);color:var(--paper)}
+h2{font-size:clamp(32px,7vw,52px);margin-bottom:10px}h3{font-size:23px;margin-bottom:6px}.lead{font-size:19px;font-style:italic}
+.pic{margin:0 0 14px;border:1px solid}.pic svg{background:#e4e4e4}figcaption{font-size:15px;color:var(--mid);padding:5px 8px;border-top:1px solid}
+.cols{display:grid;gap:20px 26px;border-top:1px solid;padding-top:14px;margin-top:14px}.rub{display:block;font-weight:700;font-size:15px;border-bottom:1px solid;margin:0 0 8px;padding-bottom:3px}
+table{width:100%;border-collapse:collapse}td{padding:7px 8px 7px 0;border-bottom:1px solid #aaa}td+td{text-align:right;padding-right:0;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:104px 1fr 52px;gap:8px;align-items:center;margin:7px 0}.bar i{display:block;height:18px;background:repeating-linear-gradient(45deg,#111 0 2px,#8a8a8a 2px 4px);border:1px solid}.bar b{text-align:right}
+.q{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid;margin:14px 0}.q div{padding:10px 8px;font-size:15px;line-height:1.3}.q div+div{border-left:1px solid}.q b{display:block;font:900 clamp(22px,5.6vw,38px)/1.15 Nadpis,serif;white-space:nowrap}
+.box{border:3px double;padding:16px;margin:18px 0;text-align:center}.box h3{font-size:clamp(24px,6vw,34px);margin:4px 0 8px}.box p{margin:0}
+.parte{border:7px solid #111;padding:20px 16px;margin:0 0 16px;text-align:center}.parte h2{margin:6px 0 12px}.parte p{font-size:18px;margin:0}
+.ads{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.ad{border:1px solid;padding:10px;font-size:16px;overflow-wrap:anywhere}.ad:nth-child(4n+3){background:#111;color:#f3f3f3}.ad b{display:block;margin-top:6px;font-size:15px}
+.turn{display:flex;justify-content:space-between;gap:10px;margin-top:28px;border-top:3px double;padding-top:14px}.btn{min-height:48px;padding:0 20px;border:2px solid #111;background:#111;color:#f3f3f3;font-weight:700}.btn.alt{background:none;color:#111}
+footer{margin-top:26px;font-size:15px;color:var(--mid)}footer a{display:inline-block;padding:6px 0}
+@media(min-width:640px){.two{grid-template-columns:1fr 1fr}.two>:nth-child(even){border-left:1px solid #999;padding-left:26px}}
+</style></head><body><main class="sheet">
+<h1 class="mast">Dominoviny</h1><div class="date"><span id="dd"></span><span id="dn"></span></div>
+<nav id="tabs" aria-label="Rubriky"></nav><section id="page" aria-live="polite"><p>Rozkládám noviny…</p></section>
+<div class="turn"><button class="btn alt" id="prev">Zpět</button><button class="btn" id="next">Otočit list</button></div>
+<footer><div id="arch"></div>Noviny hry <a href="https://do-mi-oh-yeah.netlify.app/">Do-Mi-Oh-YEAH!</a>. Čísla ze hry jsou skutečná, Bulvár a Anonce ne. Texty píše umělá inteligence, náměty dodává šéf.</footer>
+</main><script>
+const P0={0:[],1:[[0,0]],2:[[-1,-1],[1,1]],3:[[-1,-1],[0,0],[1,1]],4:[[-1,-1],[1,-1],[-1,1],[1,1]],5:[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]],6:[[-1,-1],[1,-1],[-1,0],[1,0],[-1,1],[1,1]]};
+const half=(n,y,s)=>P0[n].map(([a,b])=>`<circle cx="${a*s*.27}" cy="${y+b*s*.27}" r="${s*.095}" fill="#111"/>`).join('');
+// kostka: střed x,y, šířka s, natočení r
+const dom=(x,y,s,r,a,b,f='#fff')=>`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(1)})"><rect x="${-s/2+s*.08}" y="${-s+s*.1}" width="${s}" height="${2*s}" rx="${s*.14}" fill="#777"/><rect x="${-s/2}" y="${-s}" width="${s}" height="${2*s}" rx="${s*.14}" fill="${f}" stroke="#111" stroke-width="${s*.06}"/><path d="M${-s*.36} 0H${s*.36}" stroke="#111" stroke-width="${s*.06}"/>${half(a,-s/2,s)}${half(b,s/2,s)}</g>`;
+const dots=id=>`<defs><pattern id="${id}" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="3.5" cy="3.5" r="1.7" fill="#999"/></pattern></defs><rect width="600" height="340" fill="url(#${id})"/>`;
+const snail=`<svg viewBox="0 0 600 260" role="img" aria-label="Šnek">${dots('d2')}<rect y="205" width="600" height="55" fill="#333"/><path d="M120 208c30-34 90-22 150-24 70 0 120-8 146-70 8-22 44-20 46 6 2 60-50 90-110 90z" fill="#fff" stroke="#111" stroke-width="5"/><path d="M428 100l-8-46M450 100l16-42" stroke="#111" stroke-width="6" stroke-linecap="round"/><circle cx="419" cy="49" r="8"/><circle cx="468" cy="53" r="8"/><path d="M448 128q-10 8-20 2" fill="none" stroke="#111" stroke-width="4"/><circle cx="265" cy="118" r="82" fill="#bbb" stroke="#111" stroke-width="6"/><path d="M265 118c0-14 22-12 22 6 0 26-44 26-46-6-2-42 68-46 72 4 2 58-92 64-98-6" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/><path d="M208 72a74 74 0 0 1 60-26" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/></svg>`;
+const thief=`<svg viewBox="0 0 600 260" role="img" aria-label="Kostka se škraboškou a pytlem">${dots('d3')}${[40,90,140,190,240].map(y=>`<path d="M0 ${y}H600" stroke="#888" stroke-width="2"/>`).join('')}${dom(270,130,104,0,0,5)}<path d="M212 62q58-18 116 0v26q-26 16-46-2h-24q-20 18-46 2z" fill="#111"/><ellipse cx="243" cy="76" rx="12" ry="8" fill="#fff"/><ellipse cx="297" cy="76" rx="12" ry="8" fill="#fff"/><circle cx="246" cy="76" r="4"/><circle cx="300" cy="76" r="4"/><path d="M252 106q18 12 36 0" stroke="#111" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M395 120c-20-16 48-16 28 0 60 40 54 112-14 112s-74-72-14-112z" fill="#ccc" stroke="#111" stroke-width="5"/><path d="M322 150q40 6 74-24" stroke="#111" stroke-width="7" fill="none" stroke-linecap="round"/><text x="409" y="196" font-size="52" font-weight="900" font-family="Playfair Display,serif" text-anchor="middle">Đ</text></svg>`;
+const card=(x,r,v,s,f)=>`<g transform="translate(${x} 142) rotate(${r})"><rect x="-46" y="-68" width="92" height="136" rx="9" fill="#fff" stroke="#111" stroke-width="4"/><text x="-34" y="-32" font-size="30" font-weight="900" font-family="Playfair Display,serif">${v}</text><text y="34" font-size="68" text-anchor="middle" fill="${f}" stroke="#111" stroke-width="1.5">${s}</text></g>`;
+// spirála jako ve hře: rozměry kostek a rozestupy z 05-kresleni.js, kamera šikmo shora. Od kostky cut dál padá od konce:
+// každá se opře přesně o zadní stěnu té před ní; pořadí kreslení sousedů určuje, která je blíž ke kameře.
+const spiral3=(id,n,cut)=>{const DW=24,DT=7.5,DH=46,SP=17,RB=58/(2*Math.PI),ct=Math.cos(.78),st=Math.sin(.78),D=1500,T=DT/2,W=DW/2,C=[0,-D*st,D*ct],L=[.45,-.35,.82],S=[];let th=0,a=3,q0=0;
+for(let i=0;i<n;i++){const r=30+RB*th,b=(i*5+i*i*3+2)%7;let p=0;if(i>=cut)p=i?q0+Math.asin(Math.max(-1,(SP*(1-W/r)*Math.cos(q0)-DT)/DH)):Math.PI/2;q0=p;S.push({x:r*Math.cos(th),y:r*Math.sin(th),g:th+Math.PI/2-RB/r*.9,a,b,p});a=b;th+=SP/Math.hypot(r,RB)}
+const pr=([x,y,z])=>{const k=D/(D+y*st-z*ct);return(300+x*k*.86).toFixed(1)+' '+(190-(y*ct+z*st)*k*.86).toFixed(1)};
+for(const s of S){const cg=Math.cos(s.g),sg=Math.sin(s.g),cp=Math.cos(s.p),sp=Math.sin(s.p);
+s.w=(u,v,z)=>{u+=T;const X=u*cp-z*sp-T,Z=u*sp+z*cp;return[s.x+X*cg-v*sg,s.y+X*sg+v*cg,Z]};
+s.n=(q,r,t)=>{const X=q*cp-t*sp;return[X*cg-r*sg,X*sg+r*cg,q*sp+t*cp]};
+s.see=(m,P)=>m[0]*(C[0]-P[0])+m[1]*(C[1]-P[1])+m[2]*(C[2]-P[2])>0}
+const FC=[[1,0,0,[[T,-W,0],[T,W,0],[T,W,DH],[T,-W,DH]]],[-1,0,0,[[-T,-W,0],[-T,W,0],[-T,W,DH],[-T,-W,DH]]],[0,1,0,[[-T,W,0],[T,W,0],[T,W,DH],[-T,W,DH]]],[0,-1,0,[[-T,-W,0],[T,-W,0],[T,-W,DH],[-T,-W,DH]]],[0,0,1,[[-T,-W,DH],[T,-W,DH],[T,W,DH],[-T,W,DH]]],[0,0,-1,[[-T,-W,0],[T,-W,0],[T,W,0],[-T,W,0]]]];
+const draw=s=>{let o='';for(const[q,r,t,c]of FC){const m=s.n(q,r,t),P=c.map(e=>s.w(...e));if(!s.see(m,P[0]))continue;
+const l=Math.min(250,130+130*Math.max(0,m[0]*L[0]+m[1]*L[1]+m[2]*L[2]))|0;o+=`<path d="M${P.map(pr).join('L')}z" fill="rgb(${l},${l},${l})"/>`;
+if(q){const e=(v,z)=>pr(s.w(q*T,v,z));let d='';for(const[k,z]of[[s.a,34],[s.b,12]])for(const[u,v]of P0[k])d+='M'+[0,1,2,3,4,5,6,7].map(i=>e(u*6.3+1.9*Math.cos(i*.785),z+v*6.3+1.9*Math.sin(i*.785))).join('L')+'z';
+o+=`<path d="M${e(-9,23)}L${e(9,23)}" stroke-width=".6"/>${d&&`<path d="${d}" fill="#111" stroke="none"/>`}`}}return o};
+// kdo se kreslí dřív: before[j] = kostky, které musí být pod j
+const aft=S.map(()=>[]),cnt=S.map(()=>0),put=(u,o)=>{aft[u].push(o);cnt[o]++};
+for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const A=S[i],B=S[j];if(j-i<5){A.see(A.n(1,0,0),A.w(T,0,0))?put(i,j):put(j,i)}else if(Math.hypot(A.x-B.x,A.y-B.y)<85)A.y>B.y?put(i,j):put(j,i)}
+const left=new Set(S.keys()),O=[];while(left.size){let k=-1;for(const i of left)if(!cnt[i]&&(k<0||S[i].y>S[k].y))k=i;if(k<0)for(const i of left)if(k<0||cnt[i]<cnt[k]||cnt[i]==cnt[k]&&S[i].y>S[k].y)k=i;left.delete(k);O.push(k);aft[k].forEach(o=>cnt[o]--)}
+const sh=S.map(s=>'M'+[[-T,-W,0],[T,-W,0],[T,W,0],[-T,W,0]].map(e=>s.w(...e)).concat([[T,W,DH],[-T,W,DH],[-T,-W,DH],[T,-W,DH]].map(e=>{const v=s.w(...e);return[v[0]+v[2]*.28,v[1]-v[2]*.2,0]})).map(v=>pr([v[0],v[1],0])).join('L')+'z').join('');
+return`<svg viewBox="0 0 600 340" role="img" aria-label="Spirála z domina jako ve hře, ${cut?'padá od konce':'celá spadlá'}">${dots(id)}<path d="${sh}" fill="#666" opacity=".45"/><g stroke="#111" stroke-width=".8" stroke-linejoin="round">${O.map(i=>draw(S[i])).join('')}</g></svg>`};
+
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';'),nf=n=>n.toLocaleString('cs').replace(/\s/g,'\u00a0');
+const pic=(s,c)=>`<figure class="pic">${s}<figcaption>${esc(c)}</figcaption></figure>`,cset=a=>`<svg viewBox="0 0 600 260" role="img" aria-label="Pět hracích karet">${dots('d4')}${a.map(([v,s],i)=>card(150+i*75,-18+i*9,v,s+'\ufe0e',/[♥♦]/.test(s)?'#999':'#111')).join('')}</svg>`;
+const big=(k,r)=>`${r?`<span class="rub">${r}</span>`:''}<h2>${esc(k.n)}</h2><p class="lead">${esc(k.t)}</p>`,sm=(k,r)=>k?`<div>${r?`<span class="rub">${r}</span>`:''}<h3>${esc(k.n)}</h3><p>${esc(k.t)}</p></div>`:'';
+const tab=(h,a)=>`<div><h3>${h}</h3><table>${a.map((r,i)=>`<tr><td>${i+1}. ${esc(r[0])}</td><td>${nf(r[1])}</td></tr>`).join('')}</table></div>`,bars=(h,a)=>{const m=Math.max(...a.map(q=>q[1]));return`<div><h3>${h}</h3>${a.map(([n,v])=>`<div class="bar"><span>${esc(n)}</span><i style="width:${v/m*100}%"></i><b>${nf(v)}</b></div>`).join('')}</div>`};
+let I,cur='Titulka',ALL=[];
+// každá záložka vyjde, jen když k ní číslo něco má
+const V={
+Titulka:()=>big(I.titulka)+pic(spiral3('d8',165,122),'Ilustrace: spirála chvíli po tom, co do ní někdo strčil.')+`<div class="q">${I.cisla.map(([n,t])=>`<div><b>${nf(n)}</b>${esc(t)}</div>`).join('')}</div>`+(I.zahada?`<div class="box"><b>Záhada</b><h3>${esc(I.zahada.n)}</h3><p>${esc(I.zahada.t)}</p></div>`:'')+`<div class="cols two">${sm(I.pocasi,'Počasí')}${sm(I.prijde,'Co přijde')}</div>`,
+Lov:()=>big(I.lov)+pic(snail,'Ilustrační zvíře. Neutíkalo.')+`<div class="cols two">${tab('Lovci dne',I.lovci)}${tab('Stavitelé dne',I.stavitele)}</div><div class="cols">${tab('Nejvíc bodů',I.body)}</div>`,
+Hry:()=>big(I.hry)+pic(cset(I.karty),I.kartyPopis)+(I.stolek?`<div class="cols">${sm(I.stolek,'Od stolku')}</div>`:''),
+Krimi:()=>big(I.krimi)+pic(thief,'Podobizna sestavená podle svědků.')+`<div class="cols two">${sm(I.stopa,'Oslavenec')}${I.stity?bars('Kdo tloukl do štítů',I.stity):''}</div>`,
+Kultura:()=>big(I.kultura)+`<div class="cols two">${sm(I.laborator,'Laboratoř')}${sm(I.trh,'Trh')}</div>`,
+Parte:()=>`<div class="parte"><b>Parte</b><h2>${esc(I.parte.n)}</h2><p>${esc(I.parte.t)}</p></div>`+pic(spiral3('d9',165,0),'Poslední společný snímek.')+`<div class="cols">${bars('Kolik kostek šlo k zemi',I.pady)}</div>`,
+Bulvár:()=>big(I.bulvar[0])+`<div class="cols two">${I.bulvar.slice(1).map(x=>sm(x)).join('')}</div>`,
+Anonce:()=>`<h2>Anonce</h2>${I.reklama?`<div class="box"><b>Reklama redakce</b><h3>${esc(I.reklama.n)}</h3><p>${esc(I.reklama.t)} <a href="${esc(I.reklama.u)}">${esc(I.reklama.l)}</a></p></div>`:''}<div class="ads">${I.anonce.map(a=>`<div class="ad">${esc(a[0])}<b>${esc(a[1])}</b></div>`).join('')}</div>`};
+const KEY={Titulka:'titulka',Lov:'lov',Hry:'hry',Krimi:'krimi',Kultura:'kultura',Parte:'parte',Bulvár:'bulvar',Anonce:'anonce'};let K=[];
+const draw=(t,top)=>{cur=t;$('page').innerHTML=V[t]();$('tabs').innerHTML=K.map(k=>`<button data-go="${k}" aria-current="${k==t}">${k}</button>`).join('');const n=$('tabs'),b=n.querySelector('[aria-current=true]');n.scrollLeft=b.offsetLeft-n.clientWidth/2+b.offsetWidth/2;const i=K.indexOf(t);$('prev').style.visibility=i?'visible':'hidden';$('next').textContent=i==K.length-1?'Na titulku':'Otočit list';if(top)scrollTo(0,0)};
+const open=async d=>{I=await(await fetch('cisla/'+d+'.json',{cache:'no-cache'})).json();K=Object.keys(V).filter(k=>I[KEY[k]]);$('dd').textContent=I.den;$('dn').textContent=I.cislo;$('arch').innerHTML=ALL.length>1?'Další čísla: '+ALL.filter(x=>x!=d).slice(0,14).map(x=>`<a href="?c=${x}">${+x.slice(8)}. ${+x.slice(5,7)}.</a>`).join(', '):'';draw('Titulka')};
+$('tabs').onclick=e=>{const b=e.target.closest('[data-go]');if(b)draw(b.dataset.go,1)};$('next').onclick=()=>draw(K[(K.indexOf(cur)+1)%K.length],1);$('prev').onclick=()=>draw(K[Math.max(0,K.indexOf(cur)-1)],1);
+(async()=>{try{ALL=(await(await fetch('cisla/seznam.json',{cache:'no-cache'})).json()).sort().reverse();const c=new URLSearchParams(location.search).get('c');await open(ALL.includes(c)?c:ALL[0])}catch(e){$('page').innerHTML='<h2>Noviny dnes nedorazily</h2><p class="lead">Kamelot je na cestě. Zkus to prosím za chvíli znovu.</p>'}})();
+</script></body></html>
