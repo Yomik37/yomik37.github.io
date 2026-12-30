@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f3f3">
-<title>Dominoviny</title><meta name="description" content="Ranní noviny hry Do-Mi-Oh-YEAH!. Kdo shodil spirálu, kdo okradl krysu a proč páv neuznává výsledek."><link rel="canonical" href="https://yomikgames.cz/dominoviny/">
+<title>Dominoviny</title><meta name="description" content="Ranní noviny hry Do-Mi-Oh-YEAH!. Kdo shodil spirálu, kdo okradl krysu a proč páv neuznává výsledek."><meta name="robots" content="noindex"><link rel="canonical" href="https://yomikgames.cz/dominoviny/">
 <meta property="og:type" content="website"><meta property="og:title" content="Dominoviny"><meta property="og:description" content="Ranní noviny hry Do-Mi-Oh-YEAH!. Kdo shodil spirálu, kdo okradl krysu a proč páv neuznává výsledek."><meta property="og:url" content="https://yomikgames.cz/dominoviny/"><meta property="og:image" content="https://yomikgames.cz/dominoviny/nahled.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f3f3f3'/%3E%3Crect x='9' y='3' width='14' height='26' rx='2' fill='%23fff' stroke='%23111' stroke-width='2'/%3E%3Cpath d='M11 16h10' stroke='%23111' stroke-width='1.500'/%3E%3Ccircle cx='16' cy='9.500' r='2'/%3E%3Ccircle cx='13' cy='20' r='1.700'/%3E%3Ccircle cx='19' cy='25' r='1.700'/%3E%3C/svg%3E">
 <style>
@@ -78,7 +78,7 @@ const tab=(h,a)=>`<div><h3>${h}</h3><table>${a.map((r,i)=>`<tr><td>${i+1}. ${esc
 let I,cur='Titulka',ALL=[];
 // každá záložka vyjde, jen když k ní číslo něco má
 const V={
-Titulka:()=>big(I.titulka)+pic(spiral3('d8',165,122),'Ilustrace: spirála chvíli po tom, co do ní někdo strčil.')+`<div class="q">${I.cisla.map(([n,t])=>`<div><b>${nf(n)}</b>${esc(t)}</div>`).join('')}</div>`+(I.zahada?`<div class="box"><b>Záhada</b><h3>${esc(I.zahada.n)}</h3><p>${esc(I.zahada.t)}</p></div>`:'')+`<div class="cols two">${sm(I.pocasi,'Počasí')}${sm(I.prijde,'Co přijde')}</div>`,
+Titulka:()=>big(I.titulka)+pic(spiral3('d8',165,122),'Ilustrace: spirála chvíli po tom, co do ní někdo strčil.')+`<div class="q">${I.cisla.map(([n,t])=>`<div><b>${nf(n)}</b>${esc(t)}</div>`).join('')}</div>`+`<div class="cols two">${sm(I.pocasi,'Počasí')}${sm(I.prijde,'Co přijde')}</div>`,
 Lov:()=>big(I.lov)+pic(snail,'Ilustrační zvíře. Neutíkalo.')+`<div class="cols two">${tab('Lovci dne',I.lovci)}${tab('Stavitelé dne',I.stavitele)}</div><div class="cols">${tab('Nejvíc bodů',I.body)}</div>`,
 Hry:()=>big(I.hry)+pic(cset(I.karty),I.kartyPopis)+(I.stolek?`<div class="cols">${sm(I.stolek,'Od stolku')}</div>`:''),
 Krimi:()=>big(I.krimi)+pic(thief,'Podobizna sestavená podle svědků.')+`<div class="cols two">${sm(I.stopa,'Oslavenec')}${I.stity?bars('Kdo tloukl do štítů',I.stity):''}</div>`,

@@ -32,10 +32,6 @@
   "n": "Hvězdy čekají na losování",
   "t": "Sezóna 11 končí na Silvestra o půlnoci a hru rozzáří ohňostroj. Pak začne první týden ve znamení, který se teprve vylosuje, takže hvězdy zatím nevědí, co na nás mají."
  },
- "zahada": {
-  "n": "K čemu jsou vlastně Emeraldy?",
-  "t": "Přišel už na to někdo? Redakce to neví, a tak svolala mimořádnou poradu. Nevěděl to na ní nikdo a zápis je proto přísně tajný."
- },
  "lov": {
   "n": "Sova se chytila jen jedna",
   "t": "Hulin hlásí 156 úlovků, EliVonDrache 130 a Frogetka 106. Sova je mezi všemi 633 úlovky jediná, čímž ostatní sovy obhájily pověst moudrých ptáků."
@@ -201,6 +197,10 @@
   {
    "n": "Žába na prameni zavedla úřední hodiny",
    "t": "Kdo chce vodu, musí nově podat žádost. Formulář se vyplňuje výhradně vodovými barvami. Voda na ně je k dostání za žábou."
+  },
+  {
+   "n": "K čemu jsou vlastně Emeraldy?",
+   "t": "Přišel už na to někdo? Redakce to neví, a tak svolala mimořádnou poradu. Nevěděl to na ní nikdo a zápis je proto přísně tajný."
   }
  ],
  "anonce": [
