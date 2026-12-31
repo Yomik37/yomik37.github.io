@@ -36,3 +36,8 @@ footer{margin-top:64px;border-top:1px solid #2c2c3a;padding:24px 0 36px;color:#9
 footer .w{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 @media(max-width:640px){.wide{flex-direction:column}.wide img{width:100%}.intro{padding-top:34px}}
 .wide .b{justify-content:center;padding:24px 28px}.wide .p{margin-top:0}
+details{margin-top:18px;background:#1b1b24;border:1px solid #2c2c3a;border-radius:14px;padding:0 20px}
+details[open]{padding-bottom:18px}
+summary{cursor:pointer;font-weight:700;padding:14px 0}
+summary:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:6px}
+details li+li{margin-top:8px}
